@@ -1,5 +1,11 @@
 # @agent-wechat/rust-crates
 
+## 4.5.0
+
+### Minor Changes
+
+- [#1202](https://github.com/thisnick/agent-wechat/pull/1202) [`bad3677`](https://github.com/thisnick/agent-wechat/commit/bad3677e19a273aaf2b172615ec56d3a3386f2a7) Thanks [@thisnick](https://github.com/thisnick)! - `wechat-protocol` adds rich Favorites note builders and parsers for pictures, videos and files (`favorites::NOTE_MEDIA_LIMIT`, `favorites::NOTE_FILE_SIZE_LIMIT`, `favorites::FAVORITE_V4_THRESHOLD`, `favorites::FavoriteNoteMediaKind`, `favorites::FavoriteNoteMediaItem`, `favorites::FavoriteNotePart`, `favorites::FavoriteRichNoteItem`, `favorites::FavoriteRichNoteEdit`, `favorites::FavoriteRichNoteConflictCopy`, `favorites::favorite_note_size_desc`, `favorites::favorite_note_parts_html`, `favorites::favorite_note_parts_abstract`, `favorites::next_favorite_note_html_id`, and `FavoriteStoredNote` fields/methods `body_format`, `media`, `unsupported_media_items`, `is_editable`, `edit_parts`, `edit_text_keeping_media` for roundtripping carried-over media with `<dataitemsource/>`), plus streaming Favorites CDN upload up to 200 MiB via `/uploadstoragev4` (`favorites::PreparedFavoriteSource`, `favorites::FavoriteFileDigest::from_source`, `media::CdnClient::upload_favorite_source_async`, and `media::CdnClient::upload_favorite_source_with_refresh_async`).
+
 ## 4.4.0
 
 ### Minor Changes
